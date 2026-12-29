@@ -1,22 +1,22 @@
 {
   "username": "JuniorCorzo",
-  "generated_at": "2026-12-28T16:43:43Z",
+  "generated_at": "2026-12-29T15:03:33Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-29"
+  },
+  "total_contributions": 598,
+  "active_days": 132,
+  "avg_per_active_day": 4.5,
+  "current_streak": {
+    "length": 74,
+    "start": "2026-10-16",
     "end": "2026-12-28"
   },
-  "total_contributions": 597,
-  "active_days": 131,
-  "avg_per_active_day": 4.6,
-  "current_streak": {
-    "length": 73,
-    "start": "2026-10-16",
-    "end": "2026-12-27"
-  },
   "longest_streak": {
-    "length": 73,
+    "length": 74,
     "start": "2026-10-16",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "best_day": {
     "date": "2026-10-25",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 78
+      "total": 79
     }
   ],
   "days": [
@@ -1904,6 +1904,11 @@
     },
     {
       "date": "2026-12-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-29",
       "count": 0,
       "level": 0
     }
